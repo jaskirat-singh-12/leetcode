@@ -57,6 +57,7 @@ All Questions from 23-june-2026
 | [3498-reverse-degree-of-a-string](https://github.com/jaskirat-singh-12/leetcode/tree/master/3498-reverse-degree-of-a-string) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/jaskirat-singh-12/leetcode/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3884-first-matching-character-from-both-ends](https://github.com/jaskirat-singh-12/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/jaskirat-singh-12/leetcode/tree/master/3894-traffic-signal-color) |
 ## Counting
 |  |
 | ------- |
@@ -463,6 +464,7 @@ All Questions from 23-june-2026
 | [3871-count-commas-in-range-ii](https://github.com/jaskirat-singh-12/leetcode/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/jaskirat-singh-12/leetcode/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/jaskirat-singh-12/leetcode/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3894-traffic-signal-color](https://github.com/jaskirat-singh-12/leetcode/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -525,6 +527,7 @@ All Questions from 23-june-2026
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/jaskirat-singh-12/leetcode/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/jaskirat-singh-12/leetcode/tree/master/3498-reverse-degree-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/jaskirat-singh-12/leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/jaskirat-singh-12/leetcode/tree/master/3894-traffic-signal-color) |
 ## Geometry
 |  |
 | ------- |
